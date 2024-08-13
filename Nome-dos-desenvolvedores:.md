@@ -1,0 +1,1 @@
+Artur Zanoello, Barbara Moeller, Érico Campos, Julia hackenhaar , Lucas Sehn, Mario Fribel e Vinícius De Morais Franzen
