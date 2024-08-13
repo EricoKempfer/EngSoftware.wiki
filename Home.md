@@ -10,17 +10,17 @@ Artur Zanoello, Barbara Moeller, Érico Campos, Julia hackenhaar , Lucas Sehn, M
 
 ## Plataforma de desenvolvimento
 ### Hardware e software necessários para o desenvolvimento do projeto.
-Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de software. 
-Xcode: 
-VS Code: 
-Uma API de boleto é uma interface de programação de aplicações que permite que os desenvolvedores criem e melhorem sistemas para geração, emissão e pagamento de boletos bancários de forma automatizada. 
-A API Pix surgiu para facilitar e automatizar a interação entre as instituições financeiras e de pagamentos que ofertam Pix e usuários que recebam pagamentos. 
+### Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de software. 
+### Xcode: 
+### VS Code: 
+### Uma API de boleto é uma interface de programação de aplicações que permite que os desenvolvedores criem e melhorem sistemas para geração, emissão e ### pagamento de boletos bancários de forma automatizada. 
+### A API Pix surgiu para facilitar e automatizar a interação entre as instituições financeiras e de pagamentos que ofertam Pix e usuários que recebam ### pagamentos. 
 
 ## Plataforma de operação
 ### É o equipamento do cliente/usuário do sistema.
-Descreve-se aqui uma primeira visão das tecnologias para operacionalização do sistema, no contexto e ambiente do cliente.
-Aplicativo Web para Safari, Firefox e Google.
-Aplicativo Móvel para App Store e Play Store.
+### Descreve-se aqui uma primeira visão das tecnologias para operacionalização do sistema, no contexto e ambiente do cliente.
+### Aplicativo Web para Safari, Firefox e Google.
+### Aplicativo Móvel para App Store e Play Store.
 
 
 
