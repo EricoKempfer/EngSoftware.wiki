@@ -14,7 +14,7 @@ Artur Zanoello, Barbara Moeller, Érico Campos, Julia hackenhaar , Lucas Sehn, M
 ### Xcode: 
 ### VS Code: 
 ### Uma API de boleto é uma interface de programação de aplicações que permite que os desenvolvedores criem e melhorem sistemas para geração, emissão e ### pagamento de boletos bancários de forma automatizada. 
-### A API Pix surgiu para facilitar e automatizar a interação entre as instituições financeiras e de pagamentos que ofertam Pix e usuários que recebam ### pagamentos. 
+### A API Pix surgiu para facilitar e automatizar a interação entre as instituições financeiras e de pagamentos que ofertam Pix e usuários que recebam  pagamentos. 
 
 ## Plataforma de operação
 ### É o equipamento do cliente/usuário do sistema.
