@@ -2,7 +2,9 @@
 Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores
-Artur Zanoello, Barbara Moeller, Érico Campos, Julia hackenhaar , Lucas Sehn, Mario Fribel e Vinícius De Morais Franzen
+PO: Lucas Sehn Klauck
+SM: Vinicius De Morais Franzen
+Devs: Artur Zanoello, Barbara Moeller, Érico Campos, Julia hackenhaar , Mario Fribel
 
 # Introdução:
 ## Resumo do Projeto - Descrição textual:
